@@ -26,3 +26,4 @@ print("Merged dictionary:", merged)
 <img width="1656" height="37" alt="image" src="https://github.com/user-attachments/assets/9a2a5880-bb75-488b-94c9-936e1c2141c9" />
 
 ## Result
+The given program is executed
